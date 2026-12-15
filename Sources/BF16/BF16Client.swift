@@ -50,7 +50,10 @@ public final class BF16Client: @unchecked Sendable {
     public static let anthropicBaseURL = "https://api.bf16.ai"
 
     public static let modelDeepSeekV41Flash = "deepseek/deepseek-v4.1-flash-uncensored"
+    public static let modelDeepSeekV41Flash1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
     public static let modelDeepSeekV41FlashFast = "deepseek/deepseek-v4.1-flash-uncensored-fast"
+    public static let modelDeepSeekV41Flash1017EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+    public static let modelQwen435B = "qwen/qwen4-35b-a3b-uncensored"
     public static let modelGLM53Flash = "zai-org/glm-5.3-flash-uncensored"
     public static let modelGLM53 = "zai-org/glm-5.3-uncensored"
     public static let modelKimiK31Pro = "moonshotai/kimi-k3.1-pro-uncensored"
