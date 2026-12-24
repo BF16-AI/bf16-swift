@@ -58,6 +58,8 @@ public final class BF16Client: @unchecked Sendable {
     public static let modelQwen435B = "qwen/qwen4-35b-a3b-uncensored"
     public static let modelGLM53Flash = "zai-org/glm-5.3-flash-uncensored"
     public static let modelGLM53 = "zai-org/glm-5.3-uncensored"
+    /// Text and image input; slower output than GLM-5.3.
+    public static let modelGLM54 = "zai-org/glm-5.4-uncensored"
     public static let modelKimiK31Pro = "moonshotai/kimi-k3.1-pro-uncensored"
     public static let modelAuto = "bf16/auto"
 
